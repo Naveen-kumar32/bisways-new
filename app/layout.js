@@ -14,6 +14,7 @@ import "/public/font/fonts.css"
 import "/public/icons/icomoon/style.css"
 import "/public/icons/flaticon/font/flaticon_saylo.css"
 import "/public/css/styles.css"
+import "./blog-content.css"
 import { Public_Sans } from 'next/font/google'
 
 const publicSans = Public_Sans({

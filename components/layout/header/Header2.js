@@ -60,8 +60,8 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu, handle
 									<div className="logo-site">
 										<Link href="/">
 											<Image
-												width="139" s
-												height="39"
+												width="139"
+												height="40"
 												sizes="100vw"
 												style={{ width: "100%", height: "auto" }}
 												id="logo_header" src="/images/section/header-logo.svg" data-retina="./images/section/header-logo.svg" alt="" />
@@ -100,10 +100,10 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu, handle
 											<Link href="/" rel="home" className="main-logo">
 												<Image
 													width="139"
-													height="39"
+													height="40"
 													// sizes="100vw"
 													// style={{ width: "100%", height: "auto" }}
-													id="mobile-logo_header" alt="" src="/images/logo/logo-4.png" />
+													id="mobile-logo_header" alt="" src="/images/section/header-logo.svg" />
 											</Link>
 											<div className="mobile-nav-close" onClick={handleMobileMenu}>
 												<i className="icon-xmark" />

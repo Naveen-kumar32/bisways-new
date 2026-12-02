@@ -21,7 +21,7 @@ export default function Section2() {
 
   return (
     <>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .section5-container {
           max-width: 1400px;
           margin: 0 auto;
@@ -167,7 +167,7 @@ export default function Section2() {
           .box:active .text-box, .box:focus-within .text-box { opacity: 1; }
         }
 
-      `}</style>
+      ` }} />
 
       <section ref={sectionRef} className="s-service-2 tf-spacing-1 lazyload">
         <div className="tf-container">

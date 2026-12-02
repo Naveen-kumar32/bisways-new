@@ -1,0 +1,117 @@
+/* Styles for blog article bodies written in the admin editor.
+   Used both on the public blog page and inside the editor, so what the admin sees is what gets published. */
+
+.blog-rich-content {
+	overflow-wrap: anywhere;
+}
+
+/* Only element types that the original (pre-admin) articles never used bare are styled here,
+   so the 57 migrated articles look exactly as before. */
+.blog-rich-content h1:not([style]),
+.blog-rich-content h2:not([style]),
+.blog-rich-content h3:not([style]),
+.blog-rich-content h4:not([style]) {
+	color: #0b1972;
+	margin: 30px 0 15px;
+}
+
+.blog-rich-content ul:not(.benefit-list),
+.blog-rich-content ol {
+	padding-left: 28px;
+	margin: 0 0 20px;
+}
+
+.blog-rich-content ul:not(.benefit-list) {
+	list-style: disc;
+}
+
+.blog-rich-content ol {
+	list-style: decimal;
+}
+
+.blog-rich-content ul:not(.benefit-list) li,
+.blog-rich-content ol li {
+	margin-bottom: 8px;
+}
+
+.blog-rich-content img {
+	max-width: 100%;
+	height: auto;
+	border-radius: 10px;
+	margin: 10px 0 20px;
+}
+
+.blog-rich-content blockquote {
+	border-left: 4px solid #e6ac41;
+	background: #f6f7fb;
+	padding: 15px 20px;
+	margin: 20px 0;
+	font-style: italic;
+}
+
+.blog-rich-content hr {
+	margin: 30px 0;
+	border-color: #d8dbe8;
+}
+
+/* Tables made in the admin editor */
+.blog-rich-content .blog-table-wrap {
+	width: 100%;
+	overflow-x: auto;
+	margin: 20px 0 30px;
+}
+
+.blog-rich-content table.blog-table {
+	width: 100%;
+	min-width: 520px; /* on phones the wrapper scrolls sideways instead of squashing words */
+	border-collapse: collapse;
+	font-size: 17px;
+}
+
+.blog-rich-content table.blog-table th,
+.blog-rich-content table.blog-table td {
+	border: 1px solid #d8dbe8;
+	padding: 12px 16px;
+	text-align: left;
+	vertical-align: top;
+	min-width: 60px;
+	overflow-wrap: normal;
+}
+
+.blog-rich-content table.blog-table th {
+	background: #0b1972;
+	color: #fff;
+	font-weight: 600;
+	font-size: 18px;
+}
+
+.blog-rich-content table.blog-table tbody tr:nth-child(even) td {
+	background: #f6f7fb;
+}
+
+/* Share icons (previously a styled-jsx block in every blog file) */
+.s-blog-details .social-list.style-2 li {
+	width: 35px;
+	height: 35px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	border: 1.2px solid var(--Border-2);
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.s-blog-details .social-list.style-2 li:hover {
+	background-color: black;
+	border-color: black;
+}
+
+.s-blog-details .social-list.style-2 li i {
+	font-size: 12px;
+	color: black;
+}
+
+.s-blog-details .social-list.style-2 li:hover i {
+	color: white;
+}

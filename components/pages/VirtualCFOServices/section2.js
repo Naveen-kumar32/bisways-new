@@ -32,7 +32,7 @@ export default function Section2() {
 	}
 
 	return (
-		<section className="s-process tf-spacing-1" ref={ref} sty style={{backgroundColor:"#0b1972"}}>
+		<section className="s-process tf-spacing-1" ref={ref} style={{backgroundColor:"#0b1972"}}>
 			<div className="tf-overlay" />
 			
 			<div className="content-wrap">

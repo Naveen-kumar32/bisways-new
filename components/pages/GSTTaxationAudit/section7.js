@@ -58,7 +58,7 @@ export default function Section7() {
 
 	return (
 		<section className="s-we-do tf-spacing-3" ref={ref}>
-			<div className="tf-container flex justify-center" flex justify-center>
+			<div className="tf-container flex justify-center">
 				<div className="row">
 					<div className="col-lg-12">
 						<div className="heading mb-70">

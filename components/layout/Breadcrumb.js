@@ -22,6 +22,7 @@ export default function Breadcrumb({ date, breadcrumbTitle, breadcrumbAlt, categ
 									src={imageSrc}
 									alt={imageAlt || breadcrumbTitle || "page background"}
 									fill
+									priority
 									sizes="100%"
 									style={{ objectFit: "cover" }}
 								/>
@@ -64,6 +65,7 @@ export default function Breadcrumb({ date, breadcrumbTitle, breadcrumbAlt, categ
 									src="/images/section/blog-detail-page.svg"
 									alt={imageAlt || "page"}
 									fill
+									priority
 									sizes="100vw"
 									style={{ objectFit: "cover" }}
 								/>
@@ -184,7 +186,7 @@ export default function Breadcrumb({ date, breadcrumbTitle, breadcrumbAlt, categ
 					<div className="content-wrap">
 						<div className="bg-image" >
 							<div className="rellax" data-rellax-speed={-10}>
-								<Image src={imageSrc} alt={imageAlt || "page"} fill sizes="100vw" style={{ objectFit: "cover" }} />
+								<Image src={imageSrc} alt={imageAlt || "page"} fill priority sizes="100vw" style={{ objectFit: "cover" }} />
 							</div>
 						</div>
 						<div className="tf-overlay" />

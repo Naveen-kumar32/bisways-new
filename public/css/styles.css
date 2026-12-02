@@ -4234,6 +4234,8 @@ fieldset {
 }
 
 .tf-page-title .rellax {
+	position: absolute;
+	inset: 0;
 	width: 100%;
 	min-height: 0;
 	transition: unset;
