@@ -8,8 +8,9 @@ const path = require('path')
 // so this table cannot conflict with a live page.)
 function legacyBlogRedirects() {
     try {
-        const dataDir = process.env.BLOG_DATA_DIR || path.join(__dirname, 'data')
-        const { blogs } = JSON.parse(fs.readFileSync(path.join(dataDir, 'blogs.json'), 'utf8'))
+        // Always the copy in the repo: a separate data disk (BLOG_DATA_DIR) is not mounted during
+        // the build on hosts like Render, and the legacy aliases never change after the migration.
+        const { blogs } = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'blogs.json'), 'utf8'))
         return blogs.flatMap((blog) =>
             (blog.aliases || [])
                 .filter((alias) => /^blog-details\d+$/.test(alias))
